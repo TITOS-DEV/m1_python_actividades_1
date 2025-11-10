@@ -25,5 +25,6 @@ else:
         print("No se aplicó cupón adicional.")
 
 print("--- RESUMEN DE LA COMPRA ---")
-print(f"Precio Original: ${libro}")
-print(f"Precio Final a Pagar: ${total}")
+print(f"Precio Original: {libro}")
+
+print(f"Precio Final a Pagar: {total}")
